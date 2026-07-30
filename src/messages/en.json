@@ -1,0 +1,17 @@
+{
+  "common": {"brand": "SEO Images", "comingSoon": "Coming soon"},
+  "navigation": {"dashboard": "Dashboard", "projects": "Projects", "usage": "Usage", "billing": "Billing", "settings": "Account settings"},
+  "dashboard": {
+    "welcome": "Welcome to SEO Images",
+    "subtitle": "Prepare website images in bulk from one clean workspace.",
+    "newProject": "Create project",
+    "emptyTitle": "No projects yet",
+    "emptyText": "Your image optimization projects will appear here.",
+    "imagesProcessed": "Images processed",
+    "storageSaved": "Storage saved",
+    "activeProjects": "Active projects"
+  },
+  "language": {"label": "Language", "english": "English", "urdu": "Urdu"},
+  "auth": {"pending": "Authentication will be added in the next milestone."},
+  "errors": {"generic": "Something went wrong."}
+}

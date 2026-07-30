@@ -1,0 +1,17 @@
+{
+  "common": {"brand": "SEO Images", "comingSoon": "جلد آ رہا ہے"},
+  "navigation": {"dashboard": "ڈیش بورڈ", "projects": "پروجیکٹس", "usage": "استعمال", "billing": "بلنگ", "settings": "اکاؤنٹ سیٹنگز"},
+  "dashboard": {
+    "welcome": "SEO Images میں خوش آمدید",
+    "subtitle": "ایک صاف ورک اسپیس سے ویب سائٹ کی تصاویر کو بلک میں تیار کریں۔",
+    "newProject": "پروجیکٹ بنائیں",
+    "emptyTitle": "ابھی کوئی پروجیکٹ نہیں",
+    "emptyText": "آپ کے امیج آپٹیمائزیشن پروجیکٹس یہاں نظر آئیں گے۔",
+    "imagesProcessed": "پروسیس شدہ تصاویر",
+    "storageSaved": "بچائی گئی اسٹوریج",
+    "activeProjects": "فعال پروجیکٹس"
+  },
+  "language": {"label": "زبان", "english": "انگریزی", "urdu": "اردو"},
+  "auth": {"pending": "اگلے مرحلے میں لاگ اِن سسٹم شامل کیا جائے گا۔"},
+  "errors": {"generic": "کچھ غلط ہو گیا۔"}
+}
